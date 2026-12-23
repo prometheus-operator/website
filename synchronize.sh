@@ -32,6 +32,7 @@ cp repos/prometheus-operator/Documentation/api-reference/api.md content/docs/api
 
 # platform guide
 cp repos/prometheus-operator/Documentation/platform/platform-guide.md content/docs/platform/platform-guide.md
+cp repos/prometheus-operator/SECURITY.md content/docs/platform/security.md
 cp repos/prometheus-operator/Documentation/platform/exposing-prometheus-and-alertmanager.md content/docs/platform/exposing-prometheus-and-alertmanager.md
 cp repos/prometheus-operator/Documentation/platform/webhook.md content/docs/platform/webhook.md
 cp repos/prometheus-operator/Documentation/platform/prometheus-agent.md content/docs/platform/prometheus-agent.md
